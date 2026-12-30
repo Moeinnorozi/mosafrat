@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ایران‌تراول | رزرو آنلاین بلیط</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+
+    <!-- نوار ناوبری -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">ایران<span>تراول</span></div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">هواپیما</a></li>
+                <li><a href="#">اتوبوس</a></li>
+                <li><a href="#">قطار</a></li>
+                <li><a href="#">کشتی</a></li>
+            </ul>
+            <div class="user-menu">
+                <button class="login-btn">ورود / ثبت‌نام</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- بخش اصلی جستجو -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>سفر خود را همین امروز شروع کنید</h1>
+                <p>رزرو آسان‌ترین بلیط‌ها برای تمامی استان‌های ایران</p>
+                
+                <div class="search-container">
+                    <div class="search-grid">
+                        <div class="input-box">
+                            <label>مبدا</label>
+                            <select>
+                                <option>انتخاب استان/شهر مبدا</option>
+                                <option>تهران</option>
+                                <option>مشهد</option>
+                                <option>اصفهان</option>
+                                <option>تبریز</option>
+                                <option>شیراز</option>
+                            </select>
+                        </div>
+                        <div class="input-box">
+                            <label>مقصد</label>
+                            <select>
+                                <option>انتخاب استان/شهر مقصد</option>
+                                <option>تهران</option>
+                                <option>مشهد</option>
+                                <option>اصفهان</option>
+                                <option>تبریز</option>
+                                <option>شیراز</option>
+                            </select>
+                        </div>
+                        <div class="input-box">
+                            <label>تاریخ حرکت</label>
+                            <input type="date">
+                        </div>
+                        <div class="input-box">
+                            <label>مسافران</label>
+                            <select>
+                                <option>۱ بزرگسال</option>
+                                <option>۲ بزرگسال</option>
+                                <option>۳ بزرگسال</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="search-submit-btn">جستجوی بلیط</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- بخش نتایج (نمونه بلیط‌ها) -->
+    <main class="container content-section">
+        <h2 class="section-title">نتایج یافت شده برای شما</h2>
+
+        <!-- کارت بلیط هواپیما -->
+        <div class="ticket-card">
+            <div class="ticket-badge">هواپیما</div>
+            <div class="ticket-main">
+                <div class="route-info">
+                    <div class="point">
+                        <span class="city">تهران (THR)</span>
+                        <span class="time">۰۸:۰۰</span>
+                    </div>
+                    <div class="divider">
+                        <span class="duration">۲س ۳۰د</span>
+                        <span class="plane-icon">✈️</span>
+                    </div>
+                    <div class="point">
+                        <span class="city">مشهد (MHD)</span>
+                        <span class="time">۱۰:۳۰</span>
+                    </div>
+                </div>
+                <div class="ticket-details">
+                    <p class            class="airline">ایرلاین ماهان</p>
+                    <p class="class">اکونومی</p>
+                </div>
+            </div>
+            <div class="ticket-action">
+                <div class="price-tag">
+                    <span class="amount">۱,۴۵۰,۰۰۰</span>
+                    <span class="unit">تومان</span>
+                </div>
+                <button class="select-btn">انتخاب بلیط</button>
+            </div>
+        </div>
+
+        <!-- کارت بلیط اتوبوس -->
+        <div class="ticket-card">
+            <div class="ticket-badge bus">اتوبوس</div>
+            <div class="ticket-main">
+                <div class="route-info">
+                    <div class="point">
+                        <span class="city">اصفهان</span>
+                        <span class="time">۱۴:۰۰</span>
+                    </div>
+                    <div class="divider">
+                        <span class="duration">۶س ۰۰د</span>
+                        <span class="plane-icon">🚌</span>
+                    </div>
+                    <div class="point">
+                        <span class="city">شیراز</span>
+                        <span class="time">۲۰:۰۰</span>
+                    </div>
+                </div>
+                <div class="ticket-details">
+                    <p class="airline">شرکت اتوبوسرانی ایران</p>
+                    <p class="class">اتوبوس VIP</p>
+                </div>
+            </div>
+            <div class="ticket-action">
+                <div class="price-tag">
+                    <span class="amount">۴۲۰,۰۰۰</span>
+                    <span class="unit">تومان</span>
+                </div>
+                <button class="select-btn">انتخاب بلیط</button>
+            </div>
+        </div>
+
+    </main>
+
+</body>
